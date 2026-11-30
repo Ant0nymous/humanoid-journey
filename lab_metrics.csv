@@ -1,3 +1,3 @@
-Date,Time,CPU-Load,CPU-Temperature,Disk-Usage
-2026-11-30,21:34:35,2.7,16.8,30%
-2026-11-30,21:35:28,3.8,16.8,30%
+Date,Time,CPU-Usage,CPU-Load,CPU-Temperature,Disk-Usage-PCT,Memory-Usage-PCT
+2026-11-30,23:04:40,3.3,0.22,47.6,30,37.8
+2026-11-30,23:06:34,1.5,0.14,47.6,30,38.1
