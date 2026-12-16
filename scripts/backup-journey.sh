@@ -1,6 +1,17 @@
 #!/usr/bin/env bash
 
 set -euo pipefail
+usage() {
+    echo "Usage: $(basename "$0") [-h]"
+    echo "Creates a dated copy of the project root."
+}
+if [[ "${1:-}" == "-h" || "${1:-}" == "--help" ]]; then
+    usage
+    exit 0
+elif [[ $# -gt 0 ]]; then
+    usage >&2
+    exit 1
+fi
 
 # Backup Journey Script
 # Creates a dated copy of the project root, one level above this script.
