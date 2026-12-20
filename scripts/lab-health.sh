@@ -42,7 +42,7 @@ echo "CPU Usage: $CPU_USAGE_PERCENT%"
 echo "CPU Load (1 min): $CPU_LOAD_1M"
 echo "CPU Temperature: $CPU_TEMP°C"
 echo "Disk Usage Percentage: $DISK_USAGE_PCT%"
-echo "Memory Usage Percentage: $MEM_USAGE_PCT%./lab-health.sh"
+echo "Memory Usage Percentage: $MEM_USAGE_PCT%"
 echo
 echo "Python Version:"
 python3 --version || echo "Python3 is not installed."
