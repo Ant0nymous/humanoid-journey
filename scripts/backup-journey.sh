@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+# Backup Journey Script
+
 set -euo pipefail
 usage() {
     echo "Usage: $(basename "$0") [-h]"
@@ -13,7 +15,6 @@ elif [[ $# -gt 0 ]]; then
     exit 1
 fi
 
-# Backup Journey Script
 # Creates a dated copy of the project root, one level above this script.
 
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
