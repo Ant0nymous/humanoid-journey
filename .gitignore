@@ -2,9 +2,10 @@
 
 /scripts/*.log
 /scripts/*.tmp
-# /scripts/*.csv
+lab_metrics.csv
 /scripts/sandbox/
 .venv/
 __pycache__/
 *.pyc
 .pytest_cache/
+lab_metrics_plot.png
